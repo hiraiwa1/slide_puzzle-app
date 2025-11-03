@@ -6,8 +6,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>slide_puzzle-app</title>
   </head>
-  <body>
-    <div id="app"></div>
+  <body class="init">
+    <h1>スライド パズル</h1>
+
+    <div class="js-slide-board slide-board"></div>
+
+    <div class="card">
+      <p class="txt-start">ゲームをスタートします。</p>
+      <p class="txt-complete">completeしました。<br />経過時間：<span class="js-time-text"></span></p>
+      <button class="js-start-btn">スタート</button>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>
